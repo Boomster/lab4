@@ -1,4 +1,6 @@
 package main;
 
-public interface Accumulator {
+@FunctionalInterface
+public interface Accumulator<T> {
+    T reduce(T accumulant, T element);
 }

@@ -1,6 +1,7 @@
 package main;
 
 @FunctionalInterface
-public interface Filter<T> {
-
+public interface Supplier<T> {
+    T get();
 }
+
