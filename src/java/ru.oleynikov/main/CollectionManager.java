@@ -11,10 +11,10 @@ public class CollectionManager {
         return resList;
     }
 
-    public static <T> List<T> MyFilter(List<T> list, Converter<? super T, Boolean> applier){
+    public static <T> List<T> MyFilter(List<T> list, Predicate<? super T> applier){
         List<T> resList = new ArrayList<>();
         for(T t : list){
-            if (applier.convert(t)) resList.add(t);
+            if (applier.test(t)) resList.add(t);
         }
         return resList;
     }
